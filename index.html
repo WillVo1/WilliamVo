@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>William Vo</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f5f5f5;
+      color: #222;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #1a1a2e;
+      color: white;
+      padding: 24px 40px;
+    }
+
+    header h1 { font-size: 2rem; font-weight: 700; }
+    header p { font-size: 0.95rem; color: #aaa; margin-top: 4px; }
+
+    main {
+      display: flex;
+      flex: 1;
+      gap: 0;
+    }
+
+    /* LEFT PANEL */
+    .goals {
+      width: 380px;
+      min-width: 320px;
+      background: #fff;
+      padding: 32px 28px;
+      border-right: 1px solid #e0e0e0;
+      overflow-y: auto;
+    }
+
+    .goals h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #1a1a2e;
+      margin-bottom: 20px;
+    }
+
+    .goal-section {
+      margin-bottom: 24px;
+    }
+
+    .goal-section h3 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #888;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 6px;
+    }
+
+    .goal-section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .goal-section ul li {
+      padding: 6px 0;
+      font-size: 0.92rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      color: #333;
+    }
+
+    .goal-section ul li.done {
+      color: #aaa;
+      text-decoration: line-through;
+    }
+
+    /* RIGHT PANEL */
+    .resume {
+      flex: 1;
+      padding: 32px 36px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .resume h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #1a1a2e;
+      margin-bottom: 20px;
+    }
+
+    .resume img {
+      max-width: 100%;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+
+    @media (max-width: 768px) {
+      main { flex-direction: column; }
+      .goals { width: 100%; border-right: none; border-bottom: 1px solid #e0e0e0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>William Vo</h1>
+    <p>Aspiring Entrepreneur · Marketer · Builder</p>
+  </header>
+
+  <main>
+
+    <!-- LEFT: Goals -->
+    <aside class="goals">
+      <h2>Goals</h2>
+
+      <div class="goal-section">
+        <h3>Fitness</h3>
+        <ul>
+          <li>☐ Get into IM sport</li>
+          <li>☐ Run a marathon</li>
+          <li>☐ Get to 150 pounds</li>
+        </ul>
+      </div>
+
+      <div class="goal-section">
+        <h3>Academic / Professional</h3>
+        <ul>
+          <li>☐ Get into social media marketing</li>
+          <li>☐ Make a startup</li>
+          <li>☐ Accelerator program → $10k/month</li>
+          <li>☐ New internship for 2026–2027</li>
+          <li>☐ Publish 1 paper</li>
+        </ul>
+      </div>
+
+      <div class="goal-section">
+        <h3>Social / Hobbies</h3>
+        <ul>
+          <li>☐ Build 1 solid social group</li>
+          <li>☐ Get into DJing</li>
+          <li>☐ Get into Golf</li>
+          <li>☐ Get an executive position in a club</li>
+        </ul>
+      </div>
+
+      <div class="goal-section">
+        <h3>2026 Targets</h3>
+        <ul>
+          <li>☐ Run a marathon</li>
+          <li>☐ Create a startup with real revenue</li>
+          <li>☐ Visit 5 countries</li>
+          <li>☐ Get to 150 pounds</li>
+          <li>☐ Get into DJing</li>
+          <li>☐ Social media marketing</li>
+          <li>☐ Win a hackathon</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- RIGHT: Resume -->
+    <section class="resume">
+      <h2>Resume</h2>
+      <img src="William-Vo-resume.png" alt="William Vo Resume" />
+    </section>
+
+  </main>
+
+</body>
+</html>
